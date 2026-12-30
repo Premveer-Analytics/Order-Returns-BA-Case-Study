@@ -76,4 +76,40 @@ flowchart LR
 
 ---
 
+### 👥 Stakeholders and what they needed
+
+| Stakeholder | Pain point | What changes for them |
+|---|---|---|
+| Head of Customer Experience (sponsor) | Angry customers, rising ticket volume | Faster refunds and half the "where is my refund?" tickets |
+| Support team lead | Agents chase missing return details by email | Complete requests first time through a structured form |
+| Warehouse manager | Paper inspection sheets typed up a day later | Barcode scan updates status instantly |
+| Finance controller | Every refund approved by hand | Auto-approval under ₹2,000, a 24-hour queue above it |
+| Product manager | Must fit the app roadmap | Scoped into 3 sprints with clear priorities |
+
+### 🗓 Delivery plan
+
+| Sprint | Epic | Stories | Points |
+|---|---|---|---|
+| Sprint 1 | Self-service return request | RET-1 to RET-4 | 15 |
+| Sprint 2 | Warehouse inspection & refund approval | RET-5 to RET-8 | 15 |
+| Sprint 3 | Customer updates & reporting | RET-9 to RET-12 | 16 |
+
+### 📏 How success is measured
+
+KPIs are tracked for 8 weeks after go-live against the baseline: return-to-refund time, share of refund-status tickets, rejections for missing details and manual approvals per day. The project is a success if refund time is 4 days or less and refund-status tickets fall by half.
+
+### 🧠 BA skills demonstrated
+
+Requirements elicitation · stakeholder analysis · BRD writing · functional and non-functional requirements · traceability from business requirement to user story to test · as-is / to-be process modelling · gap and root cause analysis · RACI · MoSCoW prioritisation · story pointing · Jira backlog preparation · UAT planning · KPI definition · risk and mitigation planning
+
+### ▶️ How to use this repo
+
+1. Start with the [BRD](BRD.md) for the business context and requirements.
+2. Read the [process maps](process_maps.md) to see what changes and why.
+3. Review the [user stories](user_stories.md); each one traces back to a requirement.
+4. Import [`jira_backlog.csv`](jira_backlog.csv) into Jira with **Settings → System → External system import → CSV** to recreate the backlog.
+5. Use the [UAT plan](uat_test_cases.md) to see how each story is signed off.
+
+---
+
 👤 **Premveer Yadav** · Business Analyst · [LinkedIn](https://www.linkedin.com/in/premveeryadavofficial/)
