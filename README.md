@@ -6,6 +6,8 @@ A complete Business Analyst deliverable set for one real-world style problem: an
 
 > The company, people and figures are fictional and were created for this case study.
 
+![Summary of target impact, days saved per process step and the sprint plan](dashboard-preview.svg)
+
 ---
 
 ### 📌 The problem
